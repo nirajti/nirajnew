@@ -1,0 +1,1 @@
+ok ji js ka code run kr lo
